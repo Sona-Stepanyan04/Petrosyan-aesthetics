@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#191919" />
+    <title>Facial Analysis | Petrosyan Aesthetics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="camera-page" data-theme="dark">
+    <main class="camera-screen camera-route-screen" id="facial-camera" aria-labelledby="camera-title">
+      <button class="camera-close" type="button" data-camera-back aria-label="Back to booking form"><span aria-hidden="true">←</span></button>
+      <div class="camera-content">
+        <p class="eyebrow">FACIAL ANALYSIS</p>
+        <h1 id="camera-title">Capture your profile</h1>
+        <p class="camera-instruction" data-camera-instruction>Center your face within the oval guide</p>
+        <div class="camera-preview">
+          <video class="camera-video" data-camera-video autoplay muted playsinline aria-label="Live front-facing camera preview" hidden></video>
+          <div class="camera-waiting" data-camera-waiting hidden></div>
+          <div class="camera-overlay" aria-hidden="true"></div>
+          <p class="camera-loading-message" data-camera-loading role="status" aria-live="polite" hidden>Opening camera…</p>
+          <svg class="face-guide" data-face-guide data-step="0" viewBox="0 0 260 360" preserveAspectRatio="none" aria-hidden="true">
+            <ellipse class="face-guide-segments" cx="130" cy="180" rx="107" ry="164" pathLength="520"></ellipse>
+            <ellipse class="face-guide-active" cx="130" cy="180" rx="107" ry="164" pathLength="520"></ellipse>
+          </svg>
+          <p class="camera-error" data-camera-error role="alert" hidden></p>
+        </div>
+        <div class="camera-progress" aria-live="polite"><span data-camera-count>01/05</span><span data-camera-remaining>5 photos remaining</span></div>
+        <div class="camera-results" data-camera-results hidden></div>
+        <p class="camera-session-note">Photos remain in this browser session and are not uploaded.</p>
+        <div class="camera-actions">
+          <button class="button button-gold camera-start" type="button" data-camera-start>START CAMERA <span aria-hidden="true">→</span></button>
+          <button class="button button-gold camera-take" type="button" data-camera-take hidden>TAKE PHOTO <span aria-hidden="true">→</span></button>
+          <button class="button button-gold camera-done" type="button" data-camera-done hidden>USE PHOTOS <span aria-hidden="true">→</span></button>
+          <button class="button button-outline camera-skip" type="button" data-camera-skip>SKIP <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <canvas class="camera-canvas" data-camera-canvas hidden></canvas>
+    </main>
+    <script src="/facial-analysis.js" defer></script>
+  </body>
+</html>
